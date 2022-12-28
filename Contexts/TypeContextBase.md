@@ -1,5 +1,6 @@
 # Type Context (Base)
-Context representing a single [Type](https://learn.microsoft.com/en-us/dotnet/api/system.type?view=net-7.0) instance.
+Context representing a single [Type](https://learn.microsoft.com/en-us/dotnet/api/system.type?view=net-7.0) instance. \
+This context is [XML-enabled](../XmlEnabledContexts.md).
 
 ## Text Properties
 
@@ -41,7 +42,7 @@ Otherwise the returned value will be the link given to the generator manually or
 
 ### `Suffix`
 **Return**: \
-The name suffix of the declared type, including those for pointers (`*`), arrays (`[]`) and nullables (`?`).
+The name suffix of the declared type, including those for pointers (`*`), arrays (`[]`) and nullables (`?`). \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -50,7 +51,7 @@ The name suffix of the declared type, including those for pointers (`*`), arrays
 ### `Name`
 **Returns**: \
 The name of the declared type, potentially including generic type parameters and type suffix. \
-Also supports disambiguation by prepended namespace, should the type name exist multiple times within the loaded assemblies.
+Also supports disambiguation by prepended namespace, should the type name exist multiple times within the loaded assemblies. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -65,16 +66,16 @@ Also supports disambiguation by prepended namespace, should the type name exist 
 ## Context Properties
 
 ### `DeclaringType`
-**Returns**:
+**Returns**: \
 If the type represented by the context has a DeclaringType, a context representing that DeclaringType will be returned. \
 Otherwise, the return value will be `null` (resulting in no output). \
-**Type**:
+**Type**: \
 [SimpleTypeContext](./BasicTypeContext.md)
 
 ### `GenericArguments`
-**Returns**:
-Generic type arguments of the represented type. 
-**Type**:
+**Returns**: \
+Generic type arguments of the represented type. \
+**Type**: \
 [SimpleTypeContext](./BasicTypeContext.md)
 
 ### `GenericConstraints`
@@ -83,15 +84,6 @@ Generic argument constraints of the represented type. \
 **Type**: \
 [GenericArgumentContext](./GenericArgumentContext.md)
 
-### `Xml:*`
-**Returns**: \
-XML documentation elements (XML members nested in the `member` element associated with the represented type) of the given name (`*`). \
-**Type**: \
-[DocumentationElement](./DocumentationElementContext.md) \
-**Parameters**:
-| Name | Type | Description | Default Value |
-|------|------|-------------|---------------|
-| `Sort` | string | Criteria by which the returned elements will be sorted. | empty string |
 
 ## Condition Properties
 The default return value for condition properties in this type is `false`.
@@ -112,11 +104,6 @@ Whether the type represented by the context [has any generic arguments](https://
 ### `HasNamespace`
 **Returns**: \
 Whether the type represented by the context is contained in any namespace.
-
-### `HasXml:*`
-**Returns**: \
-Whether the XML documentation associated with the represented type contains an element of the given name (`*`). \
-The name too is case-sensitive.
 
 ### `IsClass`
 **Returns**: \

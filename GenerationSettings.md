@@ -13,7 +13,7 @@ Its structure is as follows:
 ## InputSettings
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
-| Items | [AssemblyFileItem\[\]](#assemblyfileitem) | A list of all `.dll` and (optionally) corresponding `.xml` files, that documentation should be generated for. | empty collection |
+| Items | [AssemblyFileItem](#assemblyfileitem)\[\] | A list of all `.dll` and (optionally) corresponding `.xml` files, that documentation should be generated for. | empty collection |
 | Templates | string | Path to a directory that contains the template files that the generator can use. | empty string |
 | SearchTemplateSubdirectories | boolean | Whether to search only the template directory itself for templates, or to also recursively search all its sub-directories. | true |
 | Globals | Dictionary\<string, string> | A collection of arbitrary strings, identified by keys that can be used as [global properties](./Properties.md#global-properties). | empty collection |
@@ -24,9 +24,31 @@ Its structure is as follows:
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
 | BaseDirectory | string | The path for the directory that generated files will be placed in. | empty string |
-| LinkCreation | enum | Determines how or if the generator generates hyperlinks to other documentation files. | `All` |
+| LinkCreation | [LinkCreation](./Enums/LinkCreation.md) | Determines how or if the generator generates hyperlinks to other documentation files. | `All` |
 | Validate | boolean | Whether to validate documentation web links. | false |
-| OutputExtension | string | A file extension that is supposed to be used for all generated files. Can be accessed using the `$(Extension)` placeholder in output paths. | "md" |
+| OutputExtension | string | A file extension that is supposed to be used for all generated files. Can be accessed using the `$(Extension)` placeholder in output path templates. | "md" |
 | Items | Dictionary\<[PathTargetType](#pathtargettype), [OutputItemSettings](#outputitemsettings)> | Determines which types of documentation settings will be generated, and how. | empty collection |
-| Indices | [IndexItemSettings\[\]](#indexitemsettings) | Determines if and how index (or table-of-content) files will be generated. | empty collection |
+| Indices | [IndexItemSettings](#indexitemsettings)\[\] | Determines if and how index (or table-of-content) files will be generated. | empty collection |
 | SaveLinkRepository | boolean | Deprecated. | false |
+
+## AssemblyFileItem
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| Assembly | string | The full file path to a `.dll` file that is supposed to be documented. | empty string |
+| Documentation | string | The full file path to an `.xml` file, representing the inline documentation of the `Assembly` file, emitted by the compiler. | empty string |
+
+## OutputItemSettings
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| Enabled | boolean | If set to `false`, this Item will not be considered when generating files. | false |
+| FileName | string | The [templated name](./NameTemplates.md) of the output file. | empty string |
+| EntryTemplate | string | The key of the template that documentation files generated from this Item are started with. | empty string |
+| Filter | [MemberFilter](./Enums/MemberFilter.md) | A filter to limit which members/types this Item will be considered for. | Everything **but** `Private` |
+
+## IndexItemSettings
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| Enabled | boolean | If set to `false`, this Item will not be considered when generating files. | false |
+| Target | [IndexTargetType](./Enums/IndexTargetType.md) | Value to determine which part of the logical hierarchy the index file is generated.  | `Root` |
+| FileName | string | The [templated name](./NameTemplates.md) of the output file. | empty string |
+| EntryTemplate | string | The key of the template that documentation files generated from this Item are started with. | empty string |

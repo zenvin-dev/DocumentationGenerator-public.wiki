@@ -1,7 +1,7 @@
 # Method Context
 
-Context representing a single [MethodInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.methodinfo?view=net-7.0) instance.
-
+Context representing a single [MethodInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.methodinfo?view=net-7.0) instance. \
+This context is [XML-enabled](../XmlEnabledContexts.md).
 
 ## Text Properties
 
@@ -85,16 +85,6 @@ The return type of the represented method. \
 **Type**: \
 [SimpleTypeContext](./BasicTypeContext.md)
 
-### `Xml:*`
-**Returns**: \
-XML documentation elements (XML members nested in the `member` element associated with the represented method) of the given name (`*`). \
-**Type**: \
-[DocumentationElement](./DocumentationElementContext.md) \
-**Parameters**:
-| Name | Type | Description | Default Value |
-|------|------|-------------|---------------|
-| `Sort` | string | Criteria by which the returned elements will be sorted. | empty string |
-
 
 ## Condition Properties
 
@@ -112,11 +102,6 @@ Whether the represented method is `abstract`, `static`, `virtual` or `sealed`. \
 ### `HasParameters`
 **Returns**: \
 Whether the represented method has any parameters.
-
-### `HasXml:*`
-**Returns**: \
-Whether the XML documentation associated with the represented method contains an element of the given name (`*`). \
-The name too is case-sensitive.
 
 ### `IsAbstract`
 **Returns**: \
