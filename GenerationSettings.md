@@ -1,0 +1,32 @@
+# Generation Settings
+The generation settings define how the documentation generator behaves, and what resources it has to work with when generating the documentation.
+
+The settings file uses the JSON format to provide a somewhat human-readable way of configuration. \
+Its structure is as follows:
+
+## GenerationSettings
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| Input | [InputSettings](#inputsettings) | |
+| Output | [OutputSettings](#outputsettings) | |
+
+## InputSettings
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| Items | [AssemblyFileItem\[\]](#assemblyfileitem) | A list of all `.dll` and (optionally) corresponding `.xml` files, that documentation should be generated for. | empty collection |
+| Templates | string | Path to a directory that contains the template files that the generator can use. | empty string |
+| SearchTemplateSubdirectories | boolean | Whether to search only the template directory itself for templates, or to also recursively search all its sub-directories. | true |
+| Globals | Dictionary\<string, string> | A collection of arbitrary strings, identified by keys that can be used as [global properties](./Properties.md#global-properties). | empty collection |
+| Version | string | An arbitrary string. Currently only used for the "Version" global property. | empty string |
+| LinkRepository | string | A path to a link repository file, or a directory containing multiple link repository files. | empty string |
+
+## OutputSettings
+| Property | Type | Description | Default |
+|----------|------|-------------|---------|
+| BaseDirectory | string | The path for the directory that generated files will be placed in. | empty string |
+| LinkCreation | enum | Determines how or if the generator generates hyperlinks to other documentation files. | `All` |
+| Validate | boolean | Whether to validate documentation web links. | false |
+| OutputExtension | string | A file extension that is supposed to be used for all generated files. Can be accessed using the `$(Extension)` placeholder in output paths. | "md" |
+| Items | Dictionary\<[PathTargetType](#pathtargettype), [OutputItemSettings](#outputitemsettings)> | Determines which types of documentation settings will be generated, and how. | empty collection |
+| Indices | [IndexItemSettings\[\]](#indexitemsettings) | Determines if and how index (or table-of-content) files will be generated. | empty collection |
+| SaveLinkRepository | boolean | Deprecated. | false |
