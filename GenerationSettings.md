@@ -58,51 +58,51 @@ Below is an example for a Generation Settings file.
 
 ```json
 {
-    Input: {
-        Items: [
+    "Input": {
+        "Items": [
             {
-                Assembly: "C:/source/repos/MyAwesomeProject/Core/bin/Release/MyAswesomeProject.dll",
-                Documentation: "C:/source/repos/MyAwesomeProject/Core/bin/Release/MyAswesomeProject.xml"
+                "Assembly": "C:/source/repos/MyAwesomeProject/Core/bin/Release/MyAswesomeProject.dll",
+                "Documentation": "C:/source/repos/MyAwesomeProject/Core/bin/Release/MyAswesomeProject.xml"
             }
         ],
-        Templates: "C:/Users/.../Documents/DocumentationTemplates",
-        SearchTemplateDubdirectories: true,
-        Globals: {
+        "Templates": "C:/Users/.../Documents/DocumentationTemplates",
+        "SearchTemplateDubdirectories": true,
+        "Globals": {
             "Author": "Zenvin"
         },
-        LinkRepository: "C:/Users/.../Documents/Links.zdlr"
+        "LinkRepository": "C:/Users/.../Documents/Links.zdlr"
     },
-    Output: {
-        BaseDirectory: "C:/Users/.../Documents/Documentation",
-        LinkCreation: "All",
-        Validate: false,
-        OutputExtension: "md",
-        Items: {
+    "Output": {
+        "BaseDirectory": "C:/Users/.../Documents/Documentation",
+        "LinkCreation": "All",
+        "Validate": false,
+        "OutputExtension": "md",
+        "Items": {
             "Type": {
-                Enabled: true,
-                FileName: "$(TypeAssemblyName)/$(TypeFullName)/index.$(Extension)",
-                EntryTemplate: "Entry/TypeTemplate",
-                Filter: "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
+                "Enabled": true,
+                "FileName": "$(TypeAssemblyName)/$(TypeFullName)/index.$(Extension)",
+                "EntryTemplate": "Entry/TypeTemplate",
+                "Filter": "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
             },
             "Method": {
-                Enabled: true,
-				FileName: "$(TypeAssemblyName)/$(TypeFullName)/Methods/$(MethodName).$(Extension)",
-				EntryTemplate: "Entry/MethodTemplate",
-				Filter: "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
+                "Enabled": true,
+				"FileName": "$(TypeAssemblyName)/$(TypeFullName)/Methods/$(MethodName).$(Extension)",
+				"EntryTemplate": "Entry/MethodTemplate",
+				"Filter": "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
             },
 			"Property": {
-				Enabled: true,
-				FileName: "$(TypeAssemblyName)/$(TypeFullName)/Properties/$(PropertyName).$(Extension)",
-				EntryTemplate: "Entry/PropertyTemplate",
-                Filter: "Public,Protected,Normal,Static,Declared,Indexer"
+				"Enabled": true,
+				"FileName": "$(TypeAssemblyName)/$(TypeFullName)/Properties/$(PropertyName).$(Extension)",
+				"EntryTemplate": "Entry/PropertyTemplate",
+                "Filter": "Public,Protected,Normal,Static,Declared,Indexer"
 			}
         },
-        Indices: [
+        "Indices": [
             {
-                Enabled: true,
-                Target: "Root",
-                FileName: "_Sidebar.$(Extension)",
-                EntryTemplate: "Index/Root"
+                "Enabled": true,
+                "Target": "Root",
+                "FileName": "_Sidebar.$(Extension)",
+                "EntryTemplate": "Index/Root"
             }
         ]
     }
