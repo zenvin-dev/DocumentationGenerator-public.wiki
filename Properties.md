@@ -1,6 +1,6 @@
 # Properties
-Properties play a big role in the usage of [dynamic elements](./Templates.md#dynamic-elements) in templates. Each generation [context](./Contexts.md) has different properties, and some properties may change the active context. \
-There are five different types of properties that each context can have, and which can be used in [templates](./Templates.md):
+Properties play a big role in the usage of [dynamic elements](./Templates.md#dynamic-elements) in templates. Each generation [context](./Contexts) has different properties, and some properties may change the active context. \
+There are five different types of properties that each context can have, and which can be used in [templates](./Templates):
 
 ## Text Properties
 Text properties return a string when queried. That string may be empty or not. In case there is no property with the name given by the template in the current context, a standardized warning will be returned.
@@ -15,7 +15,7 @@ The default value for when there was no Condition property with the given name f
 
 ## Global Properties
 Global properties do not belong to any context and can be accessed in any template by simply prefixing the property name in a dynamic element with an `@`. \
-For the most part, Global properties are arbitrary strings that can be passed in as part of the [Generation Settings](./DocumentationSettings.md).
+For the most part, Global properties are arbitrary strings that can be passed in as part of the [Generation Settings](./DocumentationSettings).
 There also are several built-in Global properties. Those will always overwrite Globals passed in that use the same keys.
 
 - `Version` \

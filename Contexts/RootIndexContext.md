@@ -1,7 +1,7 @@
 # Root Index Context
 Context representing the root directory of all documentation documents.
 
-**This context inherits all properties from [IndexContextBase](./IndexContextBase.md.md).**
+**This context inherits all properties from [IndexContextBase](./IndexContextBase.md).**
 
 
 ## Context Properties
@@ -10,7 +10,7 @@ Context representing the root directory of all documentation documents.
 **Returns**: \
 A list of all documented assemblies. \
 **Type**: \
-[AssemblyIndexContext](./AssemblyIndexContext.md) \
+[AssemblyIndexContext](./AssemblyIndexContext) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|

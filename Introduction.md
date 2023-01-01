@@ -21,10 +21,10 @@ As such, the tool is now capable of generating not only markdown documentation, 
 
 ## Further reading
 
-[Generation Settings](./GenerationSettings.md)
+[Generation Settings](./GenerationSettings)
 
-[Templates](./Templates.md)
+[Templates](./Templates)
 
-[Contexts](./Contexts.md)
+[Contexts](./Contexts)
 
-[Design Principles](./DesignPrinciples.md)
+[Design Principles](./DesignPrinciples)

@@ -1,7 +1,7 @@
 # Method Context
 
 Context representing a single [MethodInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.methodinfo?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts.md).
+This context is [XML-enabled](../XmlEnabledContexts).
 
 ## Text Properties
 
@@ -59,31 +59,31 @@ The name of the return type of the represented method.
 **Returns**: \
 The type that the represented method is declared in. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 ### `GenericArguments`
 **Returns**: \
 Generic arguments of the represented method. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 ### `GenericConstraints`
 **Returns**: \
 Generic argument constraints of the represented method. \
 **Type**: \
-[GenericArgumentContext](./GenericArgumentContext.md)
+[GenericArgumentContext](./GenericArgumentContext)
 
 ### `Parameters`
 **Returns**: \
 Parameters of the represented method. \
 **Type**: \
-[ParameterContext](./ParameterContext.md)
+[ParameterContext](./ParameterContext)
 
 ### `ReturnType`
 **Returns**:
 The return type of the represented method. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 
 ## Condition Properties

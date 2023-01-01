@@ -36,7 +36,7 @@ The `Template` attribute makes the generator enter a new template. This can be u
 The Template keys used with the `Template` attribute consist of the name of the template file (**without** file extension), preceded by all directory names past the template directory itself, separated by **forward slashes** (`/`).
 
 Example:
-Assume that the template directory given in the [Generation Settings](./GenerationSettings.md) is `C:\Templates`. \
+Assume that the template directory given in the [Generation Settings](./GenerationSettings) is `C:\Templates`. \
 A template file at `C:\Templates\Type.md` would have the key `Type`. \
 A template file at `C:\Templates\Sub\Item.md` would have the key `Sub/Item`. \
 And so on.

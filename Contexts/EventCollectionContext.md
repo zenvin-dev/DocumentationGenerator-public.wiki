@@ -7,17 +7,17 @@ Entry context representing multiple events.
 **Returns**: \
 The type which all events inside the represented collection are declared in. \
 **Type**: \
-[TypeContext](./TypeContext.md)
+[TypeContext](./TypeContext)
 
 ### `Values`
 **Returns**: \
 The events inside the represented collection. \
 **Type**: \
-[EventContext](./EventContext.md) \
+[EventContext](./EventContext) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter.md) | A filter to determine which events to return. | `All` |
+| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which events to return. | `All` |
 | `Sort` | string | Criteria by which the returned events will be sorted. | empty string |
 
 

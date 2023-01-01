@@ -1,6 +1,6 @@
 # Parameter Context
 Context representing a single [ParameterInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.parameterinfo?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts.md).
+This context is [XML-enabled](../XmlEnabledContexts).
 
 ## Text Properties
 
@@ -38,7 +38,7 @@ The represented parameter's type, including generic arguments and type suffix. \
 **Returns**: \
 The type of the represented parameter. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 
 ## Condition Properties

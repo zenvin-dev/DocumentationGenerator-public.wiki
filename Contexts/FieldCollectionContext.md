@@ -7,17 +7,17 @@ Entry context representing multiple fields.
 **Returns**: \
 The type which all fields inside the represented collection are declared in. \
 **Type**: \
-[TypeContext](./TypeContext.md)
+[TypeContext](./TypeContext)
 
 ### `Values`
 **Returns**: \
 The fields inside the represented collection. \
 **Type**: \
-[FieldContext](./FieldContext.md) \
+[FieldContext](./FieldContext) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter.md) | A filter to determine which fields to return. | `All` |
+| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which fields to return. | `All` |
 | `Sort` | string | Criteria by which the returned fields will be sorted. | empty string |
 
 

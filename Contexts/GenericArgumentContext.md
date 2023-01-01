@@ -1,6 +1,6 @@
 # Generic Parameter Context
 Context representing a single generic type- or method parameter. \
-This context is [XML-enabled](../XmlEnabledContexts.md).
+This context is [XML-enabled](../XmlEnabledContexts).
 
 ## Text Properties
 
@@ -23,7 +23,7 @@ A list of type names that make up the parameter's constraints. The names are sep
 **Returns**: \
 A list of constraints that apply to the represented generic parameter. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 
 ## Condition Properties

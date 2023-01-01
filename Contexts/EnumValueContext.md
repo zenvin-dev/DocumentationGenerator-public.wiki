@@ -1,6 +1,6 @@
 # Enum Value Context
 Context representing a single value declared inside an [enumeration](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum). \
-This context is [XML-enabled](../XmlEnabledContexts.md).
+This context is [XML-enabled](../XmlEnabledContexts).
 
 ## Text Properties
 
@@ -27,7 +27,7 @@ The constant numeric value assigned to the represented field.
 **Returns**: \
 The type of the enum that the represented field is declared in. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 
 ## Condition Properties

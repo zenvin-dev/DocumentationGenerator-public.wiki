@@ -1,6 +1,6 @@
 # Field Context
 Context representing a single [FieldInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.fieldinfo?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts.md).
+This context is [XML-enabled](../XmlEnabledContexts).
 
 
 ## Text Properties
@@ -56,13 +56,13 @@ Default values of the following numeric types will include identifying suffixes:
 **Returns**: \
 The declaring tpe of the represented field. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 ### `Type`
 **Returns**: \
 The type of the represented field. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext.md)
+[SimpleTypeContext](./BasicTypeContext)
 
 
 ## Condition Properties

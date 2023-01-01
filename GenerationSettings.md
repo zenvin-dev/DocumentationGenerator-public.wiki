@@ -24,7 +24,7 @@ Its structure is as follows:
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
 | BaseDirectory | string | The path for the directory that generated files will be placed in. | empty string |
-| LinkCreation | [LinkCreation](./Enums/LinkCreation.md) | Determines how or if the generator generates hyperlinks to other documentation files. | `All` |
+| LinkCreation | [LinkCreation](./Enums/LinkCreation) | Determines how or if the generator generates hyperlinks to other documentation files. | `All` |
 | Validate | boolean | Whether to validate documentation web links. | `false` |
 | OutputExtension | string | A file extension that is supposed to be used for all generated files. Can be accessed using the `$(Extension)` placeholder in output path templates. | `"md"` |
 | Items | Dictionary\<[PathTargetType](#pathtargettype), [OutputItemSettings](#outputitemsettings)> | Determines which types of documentation settings will be generated, and how. | empty collection |
@@ -41,16 +41,16 @@ Its structure is as follows:
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
 | Enabled | boolean | If set to `false`, this Item will not be considered when generating files. | `false` |
-| FileName | string | The [templated name](./NameTemplates.md) of the output file. **The built path will be combined with the `Output:BaseDirectory` path.** | empty string |
+| FileName | string | The [templated name](./NameTemplates) of the output file. **The built path will be combined with the `Output:BaseDirectory` path.** | empty string |
 | EntryTemplate | string | The key of the template that documentation files generated from this Item are started with. | empty string |
-| Filter | [MemberFilter](./Enums/MemberFilter.md) | A filter to limit which members/types this Item will be considered for. | Everything **but** `Private` |
+| Filter | [MemberFilter](./Enums/MemberFilter) | A filter to limit which members/types this Item will be considered for. | Everything **but** `Private` |
 
 ## IndexItemSettings
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
 | Enabled | boolean | If set to `false`, this Item will not be considered when generating files. | `false` |
-| Target | [IndexTargetType](./Enums/IndexTargetType.md) | Value to determine which part of the logical hierarchy the index file is generated.  | `Root` |
-| FileName | string | The [templated name](./NameTemplates.md) of the output file. **The built path will be combined with the `Output:BaseDirectory` path.** | empty string |
+| Target | [IndexTargetType](./Enums/IndexTargetType) | Value to determine which part of the logical hierarchy the index file is generated.  | `Root` |
+| FileName | string | The [templated name](./NameTemplates) of the output file. **The built path will be combined with the `Output:BaseDirectory` path.** | empty string |
 | EntryTemplate | string | The key of the template that documentation files generated from this Item are started with. | empty string |
 
 # Example
