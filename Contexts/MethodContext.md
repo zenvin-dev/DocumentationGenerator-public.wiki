@@ -15,7 +15,7 @@ A string containing all the represented method's generic parameters' names, sepa
 
 ### `Modifier`
 **Returns**: \
-Any non-access modifier(s) of the represented method, including: `static`, `abstract`, `virtual` and `sealed`.
+Any non-access modifier(s) of the represented method, including: `static`, `abstract`, `virtual` and `sealed override`.
 
 ### `Name`
 **Returns**: \
@@ -32,7 +32,7 @@ A string containing the names (and optionally also default values) of the repres
 | `DefaultValues` | boolean | Whether to include default parameter values. | `true` |
 
 **Note**: \
-This property is rather limited in how it works. For a proper representation, use the equivalent [Context Property `Parameters`](#parameters-1) and create a template to handle its return value in more detail.
+This property is rather limited in how it works. To properly represent the method's parameters in generated documentation, use the equivalent [Context Property `Parameters`](#parameters-1) and create a template to handle its return value in more detail.
 
 ### `ReturnLink`
 **Returns**: \
@@ -75,8 +75,8 @@ Generic argument constraints of the represented method. \
 
 ### `Parameters`
 **Returns**: \
-Parameters of the method represented by the context. \
-**Type**:
+Parameters of the represented method. \
+**Type**: \
 [ParameterContext](./ParameterContext.md)
 
 ### `ReturnType`
@@ -88,7 +88,7 @@ The return type of the represented method. \
 
 ## Condition Properties
 
-The default return value for condition properties in this type is `true`.
+The default return value for condition properties in this context is `true`.
 
 ### `HasGenericArguments`
 **Returns**: \

@@ -1,5 +1,4 @@
 # Field Context
-
 Context representing a single [FieldInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.fieldinfo?view=net-7.0) instance. \
 This context is [XML-enabled](../XmlEnabledContexts.md).
 
@@ -83,3 +82,12 @@ Whether the represented field has the `readonly` modifier.
 ### `IsStatic`
 **Returns**: \
 Whether the represented field has the `static` modifier.
+
+
+## Sorting Criteria
+- `AccessModifier` \
+  Sorts by access modifier, from least to most accessible.
+- `Name` \
+  Sorts alphanumerically by field name.
+- `TypeName` \
+  Sorts alphanumerically by the name of the field's type. 

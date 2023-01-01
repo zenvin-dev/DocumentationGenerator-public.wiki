@@ -8,7 +8,7 @@ This context is [XML-enabled](../XmlEnabledContexts.md).
 
 ### `Attributes`
 **Returns**: \
-All [attribute](https://learn.microsoft.com/en-us/dotnet/api/system.attribute?view=net-7.0)s attached to the type represented by the context. \
+All [attribute](https://learn.microsoft.com/en-us/dotnet/api/system.attribute?view=net-7.0)s attached to the represented type. \
 **Type**: \
 [SimpleTypeContext](./BasicTypeContext.md)
 
@@ -44,20 +44,20 @@ Otherwise `null`, resulting in no output. \
 
 ### `Descendants`
 **Returns**: \
-All types inheriting directly from the type represented by the context. \
+All types inheriting directly from the represented type. \
 **Type**: \
 [SimpleTypeContext](./BasicTypeContext.md)
 
 ### `EnumValues`
 **Returns**: \
-All values declared in the type, if the type represented by the context is an `enum`. \
+All values declared in the type, if the represented type is an `enum`. \
 Otherwise `null`, resulting in no output. \
 **Type**: \
 [EnumValueContext](./EnumValueContext.md)
 
 ### `Events`
 **Returns**: \
-[Events](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/event) declared in the type represented by the context. \
+[Events](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/event) declared in the represented type. \
 **Type**: \
 [EventContext](./EventContext.md) \
 **Parameters**:
@@ -68,7 +68,7 @@ Otherwise `null`, resulting in no output. \
 
 ### `Fields`
 **Returns**: \
-Fields declared in the type represented by the context. \
+Fields declared in the represented type. \
 **Type**: \
 [FieldContext](./FieldContext.md) \
 **Parameters**:
@@ -109,9 +109,9 @@ Methods declared in the represented type. \
 | `Filter` | [MemberFilter](../Enums/MemberFilter.md) | A filter to determine which methods to return. | `All` |
 | `Sort` | string | Criteria by which the returned methods will be sorted. | empty string |
 
-### Properties
+### `Properties`
 **Returns**: \
-Properties declared in the type represented by the context. \
+Properties declared in the represented type. \
 **Type**: \
 [PropertyContext](./PropertyContext.md) \
 **Parameters**:
@@ -122,14 +122,15 @@ Properties declared in the type represented by the context. \
 
 
 ## Condition Properties
+The default return value for condition properties in this type is `false`.
 
 ### `HasAttributes`
 **Returns**: \
-Whether the type represented by the context is decorated with one or multiple attributes.
+Whether the represented type is decorated with one or multiple attributes.
 
 ### `HasConstructors`
 **Returns**: \
-Whether the type represented by the context contains one or multiple constructors.
+Whether the represented type contains one or multiple constructors. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -137,11 +138,11 @@ Whether the type represented by the context contains one or multiple constructor
 
 ### `HasDescendants`
 **Returns**: \
-Whether the type represented by the context is used as base type by any other (documented) type.
+Whether the represented type is used as base type by any other (documented) type.
 
 ### `HasEvents`
 **Returns**: \
-Whether the type represented by the context contains one or multiple events. \
+Whether the represented type contains one or multiple events. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -149,7 +150,7 @@ Whether the type represented by the context contains one or multiple events. \
 
 ### `HasFields`
 **Returns**: \
-Whether the type represented by the context contains one or multiple fields. \
+Whether the represented type contains one or multiple fields. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -157,15 +158,15 @@ Whether the type represented by the context contains one or multiple fields. \
 
 ### `HasImplementations`
 **Returns**: \
-Whether the type represented by the context is an interface and is implemented by any other (documented) types.
+Whether the represented type is an interface and is implemented by any other (documented) types.
 
 ### `HasInterfaces`
 **Returns**: \
-Whether the type represented by the context implements one or multiple interfaces. 
+Whether the represented type implements one or multiple interfaces. 
 
 ### `HasMethods`
 **Returns**: \
-Whether the type represented by the context contains one or multiple methods. \
+Whether the represented type contains one or multiple methods. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -173,7 +174,7 @@ Whether the type represented by the context contains one or multiple methods. \
 
 ### `HasProperties`
 **Returns**: \
-Whether the type represented by the context contains one or multiple properties. \
+Whether the represented type contains one or multiple properties. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
