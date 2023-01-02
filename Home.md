@@ -29,4 +29,6 @@ As such, the tool is now capable of generating not only markdown documentation, 
 
 [Contexts](./Contexts)
 
+[Properties](./Properties)
+
 [Design Principles](./DesignPrinciples)
