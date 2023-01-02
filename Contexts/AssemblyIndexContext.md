@@ -59,7 +59,7 @@ A list of types from the assembly's global namespace. \
 
 
 ## Condition Properties
-The default return value for condition properties in this type is `false`.
+The default return value for condition properties in this context is `false`.
 
 ## Sorting Criteria
 - `Name` \

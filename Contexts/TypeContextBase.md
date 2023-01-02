@@ -86,7 +86,7 @@ Generic argument constraints of the represented type. \
 
 
 ## Condition Properties
-The default return value for condition properties in this type is `false`.
+The default return value for condition properties in this context is `false`.
 
 ### `HasBaseType`
 **Returns**: \

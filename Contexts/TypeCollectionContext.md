@@ -19,4 +19,4 @@ The types from the represented collection. \
 
 ## Condition Properties
 
-The default return value for condition properties in this type is `false`.
+The default return value for condition properties in this context is `false`.

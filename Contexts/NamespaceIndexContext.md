@@ -20,7 +20,7 @@ A list of all types from the represented namespace. \
 
 
 ## Condition Properties
-The default return value for condition properties in this type is `false`.
+The default return value for condition properties in this context is `false`.
 
 ### `IsGlobal`
 **Returns**: \

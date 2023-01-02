@@ -27,7 +27,7 @@ A list of constraints that apply to the represented generic parameter. \
 
 
 ## Condition Properties
-The default return value for condition properties in this type is `false`.
+The default return value for condition properties in this context is `false`.
 
 ### `HasConstraints`
 **Returns**: \

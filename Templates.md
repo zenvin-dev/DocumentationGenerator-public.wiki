@@ -22,7 +22,7 @@ It should also be noted that there currently is no way of escaping dynamic eleme
 
 Depending on which of the attributes below are set inside them, dynamic elements will exert different behaviours upon evaluation.
 
-**Dynamic properties rely on** [context properties](Contexts.md#properties) **to work, so reading up on those first is recommended.**
+**Dynamic properties rely on** [context properties](Contexts#properties) **to work, so reading up on those first is recommended.**
 
 ## Dynamic Elements - Content Attributes
 

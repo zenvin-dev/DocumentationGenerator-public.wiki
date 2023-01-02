@@ -21,6 +21,8 @@ As such, the tool is now capable of generating not only markdown documentation, 
 
 ## Further reading
 
+[Generating Documentation](./GettingStarted)
+
 [Generation Settings](./GenerationSettings)
 
 [Templates](./Templates)

@@ -12,7 +12,7 @@ The first path to the represented index item. ("The first" because multiple inde
 ### `ParentLink`
 **Returns**: \
 The first path to the represented item's logical parent. \
-Or an empty string, if either no parent was/will be generated due to the current [Generation Settings](../GenerationSettings.md#indexitemsettings), or the represented item does not have a logical parent.
+Or an empty string, if either no parent was/will be generated due to the current [Generation Settings](../GenerationSettings#indexitemsettings), or the represented item does not have a logical parent.
 
 
 ## Condition Properties

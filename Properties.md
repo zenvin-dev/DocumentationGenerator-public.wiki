@@ -1,5 +1,5 @@
 # Properties
-Properties play a big role in the usage of [dynamic elements](./Templates.md#dynamic-elements) in templates. Each generation [context](./Contexts) has different properties, and some properties may change the active context. \
+Properties play a big role in the usage of [dynamic elements](./Templates#dynamic-elements) in templates. Each generation [context](./Contexts) has different properties, and some properties may change the active context. \
 There are five different types of properties that each context can have, and which can be used in [templates](./Templates):
 
 ## Text Properties

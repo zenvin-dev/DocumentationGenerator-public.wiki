@@ -42,7 +42,7 @@ The type of the represented parameter. \
 
 
 ## Condition Properties
-The default return value for condition properties in this type is `true`.
+The default return value for condition properties in this context is `true`.
 
 ### `HasDefault`
 **Returns**: \
