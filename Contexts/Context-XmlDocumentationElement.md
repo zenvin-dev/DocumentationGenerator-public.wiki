@@ -10,7 +10,7 @@ More concretely, this means that every `DocumentationElementContext` represents 
 **Returns**: \
 All XML elements nested inside the represented element. \
 **Type**: \
-[DocumentationFragmentContext](./XmlDocumentationFragment)
+[DocumentationFragmentContext](XmlDocumentationFragment)
 
 
 ## Condition Properties

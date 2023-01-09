@@ -1,6 +1,6 @@
 # Type Context (Base)
 Context representing a single [Type](https://learn.microsoft.com/en-us/dotnet/api/system.type?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts).
+This context is [XML-enabled](XmlEnabledContexts).
 
 ## Text Properties
 
@@ -55,12 +55,12 @@ Also supports disambiguation by prepended namespace, should the type name exist 
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `AmbiguityScope` | [AmbiguityScope](../Enums/AmbiguityScope) | The scope to apply for type name ambiguity prevention. | `Context` |
+| `AmbiguityScope` | [AmbiguityScope](Enum-AmbiguityScope) | The scope to apply for type name ambiguity prevention. | `Context` |
 | `CutGenericParameters` | boolean | Whether to exclude generic type parameters from the returned type name. | `false` |
 | `CutSuffix` | boolean | Whether to exclude the type suffix (see `Suffix` property above) from the returned type name. | `true` |
 | `EscapeMarkdown` | boolean | Whether to escape `[` and `]` in the suffix with backslashes. | `false` |
 | `KeepGenericTypes` | boolean | Whether to use generic type names or non-generic type names for generic type arguments. <br/> Only has an effect, if the represented type has generic type arguments, is a constructed generic type, and `CutGenericParameters` is `false`. | `true` |
-| `PreventAmbiguity` | [AmbiguityPrevention](../Enums/AmbiguityPrevention) | Determines, under which circumstances type name ambiguity will be prevented by appending the type's namespace before the returned name. | `All` |
+| `PreventAmbiguity` | [AmbiguityPrevention](Enum-AmbiguityPrevention) | Determines, under which circumstances type name ambiguity will be prevented by appending the type's namespace before the returned name. | `All` |
 
 
 ## Context Properties
@@ -70,19 +70,19 @@ Also supports disambiguation by prepended namespace, should the type name exist 
 If the type represented by the context has a DeclaringType, a context representing that DeclaringType will be returned. \
 Otherwise, the return value will be `null` (resulting in no output). \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `GenericArguments`
 **Returns**: \
 Generic type arguments of the represented type. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `GenericConstraints`
 **Returns**: \
 Generic argument constraints of the represented type. \
 **Type**: \
-[GenericArgumentContext](./GenericArgumentContext)
+[GenericArgumentContext](Context-GenericArgument)
 
 
 ## Condition Properties

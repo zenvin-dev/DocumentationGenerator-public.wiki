@@ -1,7 +1,7 @@
 # Namespace Index Context
 Context representing a single documented assembly.
 
-**This context inherits all properties from [TypeContextBase](./TypeContextBase).**
+**This context inherits all properties from [TypeContextBase](Context-TypeBase).**
 
 ## Text Properties
 
@@ -16,7 +16,7 @@ The name of the represented namespace.
 **Returns**: \
 A list of all types from the represented namespace. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

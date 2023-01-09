@@ -7,17 +7,17 @@ Entry context representing multiple properties.
 **Returns**: \
 The type which all properties inside the represented collection are declared in. \
 **Type**: \
-[TypeContext](./TypeContext)
+[TypeContext](Context-Type)
 
 ### `Values`
 **Returns**: \
 The properties inside the represented collection. \
 **Type**: \
-[PropertyContext](./PropertyContext) \
+[PropertyContext](Context-Property) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which properties to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which properties to return. | `All` |
 | `Sort` | string | Criteria by which the returned properties will be sorted. | empty string |
 
 

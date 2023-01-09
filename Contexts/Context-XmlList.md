@@ -1,7 +1,7 @@
 # XML List Fragment Context
 Context representing a `list` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Context Properties
@@ -10,13 +10,13 @@ Context representing a `list` element.
 **Returns**: \
 The header item, if any. \
 **Type**: \
-[XmlListItemContext](./XmlListItemContext)
+[XmlListItemContext](Context-XmlListItem)
 
 ### `Items`
 **Returns**: \
 All `<item>` elements contained in the represented XML element. \
 **Type**: \
-[XmlListItemContext](./XmlListItemContext)
+[XmlListItemContext](Context-XmlListItem)
 
 
 ## Condition Properties

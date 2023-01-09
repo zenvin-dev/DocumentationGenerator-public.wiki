@@ -7,17 +7,17 @@ Entry context representing multiple methods.
 **Returns**: \
 The type which all methods inside the represented collection are declared in. \
 **Type**: \
-[TypeContext](./TypeContext)
+[TypeContext](Context-Type)
 
 ### `Values`
 **Returns**: \
 The methods inside the represented collection. \
 **Type**: \
-[MethodContext](./MethodContext) \
+[MethodContext](Context-Method) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which methods to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which methods to return. | `All` |
 | `Sort` | string | Criteria by which the returned methods will be sorted. | empty string |
 
 

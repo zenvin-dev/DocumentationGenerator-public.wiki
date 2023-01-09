@@ -7,15 +7,15 @@ If inline documentation is to be included, the compiler must have emitted `.xml`
 
 ## Step 2: Create templates
 Before documentation can be generated, a foundation upon which to create it is required. \
-In other words, you need to write [template](./Templates) files, which the Documentation Generator can use as a basis for its output. \
-See [here](./Examples/Templates) for example templates.
+In other words, you need to write [template](Templates) files, which the Documentation Generator can use as a basis for its output. \
+See [here](Templates) for example templates.
 
 ## Step 3 (optional): Create a link repository
 Link repositories match web documentation links to type members. Creating one or multiple up-front and passing them to the Documentation Generator prevents having to manually input links repeatedly and allows for automated continuous integration.
 
 ## Step 4: Set up Generation Settings
 To let the Generator know the locations of the source assemblies, source documentation and link repositories, as well as fine-tune lots of other behavioral properties, a Generation Settings file is required. \
-Its contents are explained [here](./GenerationSettings).
+Its contents are explained [here](GenerationSettings).
 
 ## Step 5: Hit the button
 After all of the above has been set up, you are not ready to generate documentation. \

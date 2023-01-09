@@ -1,7 +1,7 @@
 # XML Paragraph Fragment Context
 Context representing a `para` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Context Properties
@@ -10,7 +10,7 @@ Context representing a `para` element.
 **Returns**: \
 All fragments contained in the represented element's content. \
 **Type**: \
-[XmlFragmentContext](../Contexts#xml-contexts) \
+[XmlFragmentContext](Contexts#xml-contexts) \
 *Return value may contain multiple types of contexts.*
 
 

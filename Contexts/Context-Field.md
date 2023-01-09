@@ -56,13 +56,13 @@ Default values of the following numeric types will include identifying suffixes:
 **Returns**: \
 The declaring tpe of the represented field. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `Type`
 **Returns**: \
 The type of the represented field. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

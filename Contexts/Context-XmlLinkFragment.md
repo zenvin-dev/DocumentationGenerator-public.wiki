@@ -1,7 +1,7 @@
 # XML Link Fragment Context
 Context representing a `see` or `seealso` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 The element's type will be determined by declared attributes (`cref`, `href`, `langword`). The first match takes precedence.
 

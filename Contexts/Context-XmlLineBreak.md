@@ -1,7 +1,7 @@
 # XML Line Break Context
 Context representing a `br` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Condition Properties

@@ -1,7 +1,7 @@
 # XML Code Fragment Context
 Context representing a `c` or `code` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](XmlFragmentBaseContext).**
 
 
 ## Condition Properties

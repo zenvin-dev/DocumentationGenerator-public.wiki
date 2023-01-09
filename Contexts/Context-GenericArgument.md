@@ -23,7 +23,7 @@ A list of type names that make up the parameter's constraints. The names are sep
 **Returns**: \
 A list of constraints that apply to the represented generic parameter. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

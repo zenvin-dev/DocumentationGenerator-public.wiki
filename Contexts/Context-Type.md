@@ -1,8 +1,8 @@
 # Type Context
 Context representing a single [Type](https://learn.microsoft.com/en-us/dotnet/api/system.type?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts).
+This context is [XML-enabled](XmlEnabledContexts).
 
-**This context inherits all properties from [TypeContextBase](./TypeContextBase).**
+**This context inherits all properties from [TypeContextBase](Context-TypeBase).**
 
 ## Context Properties
 
@@ -10,23 +10,23 @@ This context is [XML-enabled](../XmlEnabledContexts).
 **Returns**: \
 All [attribute](https://learn.microsoft.com/en-us/dotnet/api/system.attribute?view=net-7.0)s attached to the represented type. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `BaseType`
 **Returns**: \
 A context representing the BaseType of the type represented by the current context. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `Constructors`
 **Returns**: \
 Constructors of the type represented by the current context. \
 **Type**: \
-[MethodContext](./MethodContext) \
+[MethodContext](Context-Method) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which constructors to return. Should include "Constructor" in this case. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which constructors to return. Should include "Constructor" in this case. | `All` |
 | `Sort` | string | Criteria by which the returned constructors will be sorted. | empty string |
 
 **Sorting Criteria**:
@@ -40,48 +40,48 @@ Constructors of the type represented by the current context. \
 Parameters used in the type's `Invoke` method, if the type represent by the context is a `delegate`. \
 Otherwise `null`, resulting in no output. \
 **Type**: \
-[ParameterContext](./ParameterContext)
+[ParameterContext](Context-Parameter)
 
 ### `Descendants`
 **Returns**: \
 All types inheriting directly from the represented type. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `EnumValues`
 **Returns**: \
 All values declared in the type, if the represented type is an `enum`. \
 Otherwise `null`, resulting in no output. \
 **Type**: \
-[EnumValueContext](./EnumValueContext)
+[EnumValueContext](Context-EnumValue)
 
 ### `Events`
 **Returns**: \
 [Events](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/event) declared in the represented type. \
 **Type**: \
-[EventContext](./EventContext) \
+[EventContext](Context-Event) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which events to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which events to return. | `All` |
 | `Sort` | string | Criteria by which the returned events will be sorted. | empty string |
 
 ### `Fields`
 **Returns**: \
 Fields declared in the represented type. \
 **Type**: \
-[FieldContext](./FieldContext) \
+[FieldContext](Context-Field) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which field to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which field to return. | `All` |
 | `Sort` | string | Criteria by which the returned fields will be sorted. | empty string |
 
 ### `Implementations`
 **Returns**: \
 Every type implementing type represented by the context, if that type is an `interface`. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext) \
+[SimpleTypeContext](Context-BasicType) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -91,7 +91,7 @@ Every type implementing type represented by the context, if that type is an `int
 **Returns**: \
 All base types preceding the represented type in its inheritance chain, in order. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext) \
+[SimpleTypeContext](Context-BasicType) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -102,22 +102,22 @@ All base types preceding the represented type in its inheritance chain, in order
 **Returns**: \
 Methods declared in the represented type. \
 **Type**: \
-[MethodContext](./MethodContext) \
+[MethodContext](Context-Method) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which methods to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which methods to return. | `All` |
 | `Sort` | string | Criteria by which the returned methods will be sorted. | empty string |
 
 ### `Properties`
 **Returns**: \
 Properties declared in the represented type. \
 **Type**: \
-[PropertyContext](./PropertyContext) \
+[PropertyContext](Context-Property) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which properties to return. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which properties to return. | `All` |
 | `Sort` | string | Criteria by which the returned properties will be sorted. | empty string |
 
 
@@ -134,7 +134,7 @@ Whether the represented type contains one or multiple constructors. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which constructors are considered when evaluating the condition. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which constructors are considered when evaluating the condition. | `All` |
 
 ### `HasDescendants`
 **Returns**: \
@@ -146,7 +146,7 @@ Whether the represented type contains one or multiple events. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which events are considered when evaluating the condition. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which events are considered when evaluating the condition. | `All` |
 
 ### `HasFields`
 **Returns**: \
@@ -154,7 +154,7 @@ Whether the represented type contains one or multiple fields. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which fields are considered when evaluating the condition. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which fields are considered when evaluating the condition. | `All` |
 
 ### `HasImplementations`
 **Returns**: \
@@ -170,7 +170,7 @@ Whether the represented type contains one or multiple methods. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which methods are considered when evaluating the condition. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which methods are considered when evaluating the condition. | `All` |
 
 ### `HasProperties`
 **Returns**: \
@@ -178,4 +178,4 @@ Whether the represented type contains one or multiple properties. \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
-| `Filter` | [MemberFilter](../Enums/MemberFilter) | A filter to determine which properties are considered when evaluating the condition. | `All` |
+| `Filter` | [MemberFilter](Enum-MemberFilter) | A filter to determine which properties are considered when evaluating the condition. | `All` |

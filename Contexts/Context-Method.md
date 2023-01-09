@@ -64,31 +64,31 @@ The name of the return type of the represented method.
 **Returns**: \
 The type that the represented method is declared in. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `GenericArguments`
 **Returns**: \
 Generic arguments of the represented method. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `GenericConstraints`
 **Returns**: \
 Generic argument constraints of the represented method. \
 **Type**: \
-[GenericArgumentContext](./GenericArgumentContext)
+[GenericArgumentContext](Context-GenericArgument)
 
 ### `Parameters`
 **Returns**: \
 Parameters of the represented method. \
 **Type**: \
-[ParameterContext](./ParameterContext)
+[ParameterContext](Context-Parameter)
 
 ### `ReturnType`
 **Returns**:
 The return type of the represented method. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

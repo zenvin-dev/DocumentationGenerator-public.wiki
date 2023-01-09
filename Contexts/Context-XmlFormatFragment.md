@@ -1,5 +1,5 @@
 # XML Format Fragment Context
-Context representing a ny of the following formatting elements (both opening and closing tags, respectively):
+Context representing any of the following formatting elements (both opening and closing tags, respectively):
 
 | Tag | Format |
 |-----|--------|
@@ -9,7 +9,7 @@ Context representing a ny of the following formatting elements (both opening and
 | `<em>` | Italic |
 | `<u>` | Underlined |
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Condition Properties

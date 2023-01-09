@@ -1,7 +1,7 @@
 # XML Text Context
 Context representing raw text from XML documentation.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Condition Properties

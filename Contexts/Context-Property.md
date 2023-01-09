@@ -1,6 +1,6 @@
 # Property Context
 Context representing a single [PropertyInfo](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.propertyinfo?view=net-7.0) instance. \
-This context is [XML-enabled](../XmlEnabledContexts).
+This context is [XML-enabled](XmlEnabledContexts).
 
 ## Text Properties
 
@@ -68,19 +68,19 @@ The name of the type of the represented property. \
 **Returns**: \
 The type that the represented property is declared in. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `Parameters`
 **Returns**: \
 Parameters of the represented property. \
 **Type**: \
-[ParameterContext](./ParameterContext)
+[ParameterContext](Context-Parameter)
 
 ### `Type`
 **Returns**:
 The type of the represented property. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

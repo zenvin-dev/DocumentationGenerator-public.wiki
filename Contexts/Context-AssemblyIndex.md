@@ -1,7 +1,7 @@
 # Assembly Index Context
 Context representing a single documented assembly.
 
-**This context inherits all properties from [TypeContextBase](./TypeContextBase).**
+**This context inherits all properties from [TypeContextBase](Context-TypeBase).**
 
 
 ## Text Properties
@@ -30,7 +30,7 @@ The version of the represented assembly, obtained through its [AssemblyName](htt
 **Returns**: \
 A list of all types in the represented assembly. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext) \
+[SimpleTypeContext](Context-BasicType) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -40,7 +40,7 @@ A list of all types in the represented assembly. \
 **Returns**: \
 A list of all namespaces in the represented assembly. \
 **Type**: \
-[NamespaceIndexContext](./NamespaceIndexContext) \
+[NamespaceIndexContext](Context-NamespaceIndex) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|
@@ -51,7 +51,7 @@ A list of all namespaces in the represented assembly. \
 **Returns**: \
 A list of types from the assembly's global namespace. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext) \
+[SimpleTypeContext](Context-BasicType) \
 **Parameters**:
 | Name | Type | Description | Default Value |
 |------|------|-------------|---------------|

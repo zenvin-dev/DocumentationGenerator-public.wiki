@@ -14,7 +14,7 @@ The name of the assembly that the types on the represented collection come from.
 **Returns**: \
 The types from the represented collection. \
 **Type**: \
-[TypeContext](./TypeContext)
+[TypeContext](Context-Type)
 
 
 ## Condition Properties

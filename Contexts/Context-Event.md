@@ -1,6 +1,6 @@
 # Event Context
 Context representing a single [event](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/event). \
-This context is [XML-enabled](../XmlEnabledContexts).
+This context is [XML-enabled](XmlEnabledContexts).
 
 
 ## Text Properties
@@ -45,19 +45,19 @@ The name of the represented event's [type](https://learn.microsoft.com/en-us/dot
 **Returns**: \
 The declaring tpe of the represented event. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 ### `Parameters`
 **Returns**: \
 Parameters of the represented event's `Invoke` method. \
 **Type**: \
-[ParameterContext](./ParameterContext)
+[ParameterContext](Context-Parameter)
 
 ### `Type`
 **Returns**: \
 The type of the represented event. \
 **Type**: \
-[SimpleTypeContext](./BasicTypeContext)
+[SimpleTypeContext](Context-BasicType)
 
 
 ## Condition Properties

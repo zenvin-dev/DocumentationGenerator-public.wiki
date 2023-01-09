@@ -5,37 +5,37 @@ All XML-enabled contexts include the following [properties](Properties):
 
 ## Context Properties
 All context properties listed below have a `Sort` parameter. \
-For sorting criteria, see [DocumentationElementContext](./Contexts/DocumentationElementContext).
+For sorting criteria, see [DocumentationElementContext](DocumentationElementContext).
 
 ### `Example`
 **Returns**: \
 All `<example>` elements associated with the represented member. horthand for `Xml:example`. \
 **Type**: \
-[DocumentationElementContext](./Contexts/DocumentationElementContext)
+[DocumentationElementContext](DocumentationElementContext)
 
 ### `Summary`
 **Returns**: \
 All `<summary>` elements associated with the represented member. Shorthand for `Xml:summary` \
 **Type**: \
-[DocumentationElementContext](./Contexts/DocumentationElementContext)
+[DocumentationElementContext](DocumentationElementContext)
 
 ### `Remarks`
 **Returns**: \
 All `<remarks>` elements associated with the represented member. Shorthand for `Xml:Remarks`. \
 **Type**: \
-[DocumentationElementContext](./Contexts/DocumentationElementContext)
+[DocumentationElementContext](DocumentationElementContext)
 
 ### `Returns`
 **Returns**: \
 All `<returns>` elements associated with the represented member. Shorthand for `Xml:returns`. \
 **Type**: \
-[DocumentationElementContext](./Contexts/DocumentationElementContext)
+[DocumentationElementContext](DocumentationElementContext)
 
 ### `Xml:*`
 **Returns**: \
 All elements of the given name (`*`) associated with the represented member. The element name is case-sensitive and includes leading/trailing whitespaces. \
 **Type**: \
-[DocumentationElementContext](./Contexts/DocumentationElementContext) \
+[DocumentationElementContext](DocumentationElementContext) \
 **Info**: \
 The property name can be extended to include an `@n` suffix, where `n` is an arbitrary integral number. This will cause the property to only return the `n`-th element of the given name (`*`) associated with the represented member. \
 The number represents an index and is 0-based. Should there be no `n`-th element, `null` will be returned, resulting in no output.

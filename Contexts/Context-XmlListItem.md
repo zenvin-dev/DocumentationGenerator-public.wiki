@@ -7,7 +7,7 @@ Context representing a `listheader` or `item` element.
 **Returns**: \
 All fragments nested inside the represented item. \
 **Type**: \
-[XmlFragmentContext](../Contexts#xml-contexts) \
+[XmlFragmentContext](Contexts#xml-contexts) \
 *Return value may contain multiple types of contexts.*
 
 

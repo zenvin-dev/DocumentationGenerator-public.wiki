@@ -21,14 +21,14 @@ As such, the tool is now capable of generating not only markdown documentation, 
 
 ## Further reading
 
-[Generating Documentation](./GettingStarted)
+[Generating Documentation](GettingStarted)
 
-[Generation Settings](./GenerationSettings)
+[Generation Settings](GenerationSettings)
 
-[Templates](./Templates)
+[Templates](Example-Templates)
 
-[Contexts](./Contexts)
+[Contexts](Contexts)
 
-[Properties](./Properties)
+[Properties](Properties)
 
-[Design Principles](./DesignPrinciples)
+[Design Principles](DesignPrinciples)

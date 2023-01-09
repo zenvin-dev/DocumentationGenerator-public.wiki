@@ -1,7 +1,7 @@
 # XML Parameter Fragment Context
 Context representing a `paramref` element.
 
-**This context inherits all properties from [XmlFragmentContextBase](./XmlFragmentBaseContext).**
+**This context inherits all properties from [XmlFragmentContextBase](Context-XmlFragmentBase).**
 
 
 ## Text Properties
