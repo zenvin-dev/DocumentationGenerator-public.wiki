@@ -13,6 +13,11 @@ The full access modifier of the represented method.
 **Returns**: \
 A string containing all the represented method's generic parameters' names, separated by a comma and a space (`, `).
 
+### `Link`
+**Returns**: \
+The link to the documentation for the represented method. \
+If the method itself will not have a documentation file generated, a link to the method's declaring type will be provided instead (if possible).
+
 ### `Modifier`
 **Returns**: \
 Any non-access modifier(s) of the represented method, including: `static`, `abstract`, `virtual` and `sealed override`.
