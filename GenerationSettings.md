@@ -18,6 +18,7 @@ Its structure is as follows:
 | SearchTemplateSubdirectories | boolean | Whether to search only the template directory itself for templates, or to also recursively search all its sub-directories. | `true` |
 | Globals | Dictionary\<string, string> | A collection of arbitrary strings, identified by keys that can be used as [global properties](Properties#global-properties). | empty collection |
 | Version | string | An arbitrary string. Currently only used for the "Version" global property. | empty string |
+| TrimFileExtensions | boolean | Whether to exclude the file extension from (relative) links to local files. | `false` |
 | LinkRepository | string | A path to a link repository file, or a directory containing multiple link repository files. | empty string |
 
 ## OutputSettings
@@ -28,7 +29,7 @@ Its structure is as follows:
 | Validate | boolean | Whether to validate documentation web links. | `false` |
 | TrimFileExtensions | string | Whether to trim the file extension from relative documentation links. This is required when working with GitHub wikis, as they will create incorrect hyperlinks if file extensions are included in relative paths. | `false` |
 | OutputExtension | string | A file extension that is supposed to be used for all generated files. Can be accessed using the `$(Extension)` placeholder in output path templates. | `"md"` |
-| Items | Dictionary\<[PathTargetType](#pathtargettype), [OutputItemSettings](#outputitemsettings)> | Determines which types of documentation settings will be generated, and how. | empty collection |
+| Items | Dictionary\<[PathTargetType](Enum-PathTargetType), [OutputItemSettings](#outputitemsettings)> | Determines which types of documentation settings will be generated, and how. | empty collection |
 | Indices | [IndexItemSettings](#indexitemsettings)\[\] | Determines if and how index (or table-of-content) files will be generated. | empty collection |
 | SaveLinkRepository | boolean | Deprecated. | `false` |
 
@@ -50,7 +51,7 @@ Its structure is as follows:
 | Property | Type | Description | Default |
 |----------|------|-------------|---------|
 | Enabled | boolean | If set to `false`, this Item will not be considered when generating files. | `false` |
-| Target | [IndexTargetType](IndexTargetType) | Value to determine which part of the logical hierarchy the index file is generated.  | `Root` |
+| Target | [IndexTargetType](Enum-IndexTargetType) | Value to determine which part of the logical hierarchy the index file is generated.  | `Root` |
 | FileName | string | The [templated name](NameTemplates) of the output file. **The built path will be combined with the `Output:BaseDirectory` path.** | empty string |
 | EntryTemplate | string | The key of the template that documentation files generated from this Item are started with. | empty string |
 
@@ -77,6 +78,7 @@ Below is an example for a Generation Settings file.
         "BaseDirectory": "C:/Users/.../Documents/Documentation",
         "LinkCreation": "All",
         "Validate": false,
+        "TrimFileExtensions": false,
         "OutputExtension": "md",
         "Items": {
             "Type": {
@@ -93,8 +95,8 @@ Below is an example for a Generation Settings file.
             },
 			"Property": {
 				"Enabled": true,
-				"FileName": "$(TypeAssemblyName)/$(TypeFullName)/Properties/$(PropertyName).$(Extension)",
-				"EntryTemplate": "Entry/PropertyTemplate",
+                "FileName": "$(TypeAssemblyName)/$(TypeFullName)Properties/$(PropertyName).$(Extension)",
+                "EntryTemplate": "Entry/PropertyTemplate",
                 "Filter": "Public,Protected,Normal,Static,Declared,Indexer"
 			}
         },

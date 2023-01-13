@@ -40,9 +40,9 @@ The name of the type of the represented field. \
 
 ### `Value`
 **Returns**: \
-The default value of the represented field, or "N/A", if the field does not have a default value. \
-`Char` and `String` fields' default values will include quotation marks (`'` and `"`, respectively). \
-Default values of the following numeric types will include identifying suffixes:
+The value of the represented field if the field is `const`ant. Otherwise an empty string. \
+`Char` and `String` values will include quotation marks (`'` and `"`, respectively). \
+Values of the following numeric types will include identifying suffixes:
 - `Decimal` (`d`)
 - `Int64` (`l`)
 - `Single` (`f`)
@@ -66,6 +66,8 @@ The type of the represented field. \
 
 
 ## Condition Properties
+
+The default return value for condition properties in this context is `true`.
 
 ### `HasModifier`
 **Returns**: \

@@ -25,7 +25,7 @@ As such, the tool is now capable of generating not only markdown documentation, 
 
 [Generation Settings](GenerationSettings)
 
-[Templates](Example-Templates)
+[Templates](Templates) ([Examples](Example-Templates))
 
 [Contexts](Contexts)
 
