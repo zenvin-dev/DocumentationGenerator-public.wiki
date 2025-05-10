@@ -89,16 +89,16 @@ Below is an example for a Generation Settings file.
             },
             "Method": {
                 "Enabled": true,
-				"FileName": "$(TypeAssemblyName)/$(TypeFullName)/Methods/$(MethodName).$(Extension)",
-				"EntryTemplate": "Entry/MethodTemplate",
-				"Filter": "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
+		"FileName": "$(TypeAssemblyName)/$(TypeFullName)/Methods/$(MethodName).$(Extension)",
+		"EntryTemplate": "Entry/MethodTemplate",
+		"Filter": "Instance,Static,Public,Protected,Declared,Normal,Indexer,Constructor,Extension,ReadOnly,Constant"
             },
-			"Property": {
-				"Enabled": true,
+            "Property": {
+                "Enabled": true,
                 "FileName": "$(TypeAssemblyName)/$(TypeFullName)Properties/$(PropertyName).$(Extension)",
                 "EntryTemplate": "Entry/PropertyTemplate",
                 "Filter": "Public,Protected,Normal,Static,Declared,Indexer"
-			}
+            }
         },
         "Indices": [
             {
